@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+folium
+networkx
+geopy
+statsmodels
+prophet
+
+# Optional — LSTM forecasting only. Requires Python 3.11 or 3.12 (not supported on 3.14 yet):
+# tensorflow
